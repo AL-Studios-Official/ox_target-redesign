@@ -2,7 +2,7 @@
 
 A new UI for [ox_target](https://github.com/communityox/ox_target) by **AL-Studios**. Free.
 
-Only the UI is changed. The Lua is the same as the original ox_target 1.18.0, so every script, target and zone you already have keeps working.
+Only the UI is changed. The Lua is the same as the original ox_target 1.18.1, so every script, target and zone you already have keeps working.
 
 <p>
   <img src=".github/images/01-vehicle.png" height="260" alt="Vehicle options">
