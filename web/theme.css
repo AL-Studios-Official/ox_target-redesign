@@ -1,0 +1,26 @@
+/* =========================================================================
+   ox_target Redesign — THEME
+   Change the colors here. Values are "R G B" (space separated, no commas).
+   ========================================================================= */
+:root {
+  /* Main color (eye, highlights, stripe, hovered icon) */
+  --accent-rgb: 190 238 17;
+
+  /* Icon/arrow color on the dark boxes. For dark main colors use a lighter
+     shade of it here, for bright colors just use the same value. */
+  --accent-soft-rgb: 190 238 17;
+
+  /* Icon color on a filled main-color box. Dark for bright colors, white for dark ones. */
+  --on-accent: #0f1204;
+
+  /* Leave these two as they are */
+  --accent: rgb(var(--accent-rgb));
+  --accent-soft: rgb(var(--accent-soft-rgb));
+}
+
+/* Examples:
+   Purple  -> --accent-rgb: 66 0 255;    --accent-soft-rgb: 160 135 255; --on-accent: #ffffff;
+   Blue    -> --accent-rgb: 59 130 246;  --accent-soft-rgb: 120 170 255; --on-accent: #ffffff;
+   Red     -> --accent-rgb: 239 68 68;   --accent-soft-rgb: 248 130 130; --on-accent: #ffffff;
+   Orange  -> --accent-rgb: 249 115 22;  --accent-soft-rgb: 249 115 22;  --on-accent: #1a0d02;
+*/
