@@ -5,6 +5,7 @@ const body = document.body;
 const eye = document.getElementById("eye");
 
 let clearTimer = 0;
+let offTimer = 0;
 
 // Animate the list out before clearing it
 function hideOptions(instant) {
@@ -22,10 +23,23 @@ function setHover(on) {
 window.addEventListener("message", (event) => {
   switch (event.data.event) {
     case "visible": {
-      hideOptions(true);
+      clearTimeout(offTimer);
       setHover(false);
-      body.style.visibility = event.data.state ? "visible" : "hidden";
-      body.classList.toggle("is-on", !!event.data.state);
+      if (event.data.state) {
+        hideOptions(true);
+        body.classList.remove("is-off");
+        body.classList.add("is-on");
+        body.style.visibility = "visible";
+        return;
+      }
+      // Animate the eye and options out before hiding the page
+      hideOptions(false);
+      body.classList.remove("is-on");
+      body.classList.add("is-off");
+      offTimer = setTimeout(() => {
+        body.style.visibility = "hidden";
+        body.classList.remove("is-off");
+      }, 220);
       return;
     }
 

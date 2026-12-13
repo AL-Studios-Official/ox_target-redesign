@@ -74,6 +74,7 @@ p { margin: 0; }
   transition: background var(--t), box-shadow var(--t);
 }
 body.is-on #eye { animation: eyeIn 320ms var(--spring) both; }
+body.is-off #eye { animation: eyeOut 200ms var(--ease) both; }
 
 .eye__icon {
   width: 17px;
@@ -224,6 +225,9 @@ body.is-on #eye { animation: eyeIn 320ms var(--spring) both; }
 @keyframes eyeIn {
   from { opacity: 0; transform: scale(.6); }
   to { opacity: 1; transform: none; }
+}
+@keyframes eyeOut {
+  to { opacity: 0; transform: scale(.6); }
 }
 @keyframes optIn {
   from { opacity: 0; transform: translateX(-14px) scale(.96); }
