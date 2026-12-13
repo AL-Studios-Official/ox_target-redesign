@@ -1,17 +1,17 @@
 /* =========================================================================
-   ox_target Redesign — THEME
+   ox_target Redesign — THEME (AL-Studios keycap)
    Change the colors here. Values are "R G B" (space separated, no commas).
    ========================================================================= */
 :root {
-  /* Main color (eye, highlights, stripe, hovered icon) */
-  --accent-rgb: 190 238 17;
+  /* Main color (eye hover, icon tone, picked flash) */
+  --accent-rgb: 246 201 69;
 
-  /* Icon/arrow color on the dark boxes. For dark main colors use a lighter
+  /* Icon color on the dark keys. For dark main colors use a lighter
      shade of it here, for bright colors just use the same value. */
-  --accent-soft-rgb: 190 238 17;
+  --accent-soft-rgb: 246 201 69;
 
-  /* Icon color on a filled main-color box. Dark for bright colors, white for dark ones. */
-  --on-accent: #0f1204;
+  /* Text color on a filled main-color key. Dark for bright colors, white for dark ones. */
+  --on-accent: #0b0c0e;
 
   /* Leave these two as they are */
   --accent: rgb(var(--accent-rgb));
@@ -20,7 +20,7 @@
 
 /* Examples:
    Purple  -> --accent-rgb: 66 0 255;    --accent-soft-rgb: 160 135 255; --on-accent: #ffffff;
-   Blue    -> --accent-rgb: 59 130 246;  --accent-soft-rgb: 120 170 255; --on-accent: #ffffff;
-   Red     -> --accent-rgb: 239 68 68;   --accent-soft-rgb: 248 130 130; --on-accent: #ffffff;
-   Orange  -> --accent-rgb: 249 115 22;  --accent-soft-rgb: 249 115 22;  --on-accent: #1a0d02;
+   Blue    -> --accent-rgb: 125 170 255; --accent-soft-rgb: 125 170 255; --on-accent: #0b0c0e;
+   Green   -> --accent-rgb: 110 231 160; --accent-soft-rgb: 110 231 160; --on-accent: #0b0c0e;
+   Red     -> --accent-rgb: 255 120 120; --accent-soft-rgb: 255 120 120; --on-accent: #0b0c0e;
 */
