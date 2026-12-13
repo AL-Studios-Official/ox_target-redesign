@@ -10,14 +10,14 @@ Only the UI is changed. The Lua is the same as the original ox_target 1.18.1, so
 </p>
 
 ## Features
-- Every option is its own box next to the eye instead of one big dark panel
-- Animations when the menu opens, when you hover an option and when you click it
-- The eye lights up in your colour when you look at something
-- Light on performance: no blur filters or big shadows, animations only move and fade elements
-- One colour in `web/theme.css` changes the whole UI, with ready examples in the file
+- Every option is its own keycap next to the eye instead of one big dark panel
+- Hovered option turns into a light key and presses down when you click it
+- The eye lights up when you look at something
+- Light on performance: no blur filters, animations only move and fade elements
+- One colour in `web/theme.css` changes the icon colour, with ready examples in the file
 - `iconColor` set in your scripts still works
 - Long option names get cut so the menu doesn't break
-- Inter font included, no external font requests
+- Geist font from Google Fonts, falls back to the included Inter when offline
 
 ## Installation
 **Full resource (recommended)**
@@ -46,6 +46,7 @@ Open `web/theme.css` and change `--accent-rgb` (format `R G B`, no commas). The 
 
 ## Credits and licenses
 - ox_target © Overextended, MIT License (see [`LICENSE`](LICENSE))
+- Geist font by Vercel, SIL Open Font License 1.1 (loaded from Google Fonts)
 - Inter font by Rasmus Andersson, SIL Open Font License 1.1 (see [`web/fonts/LICENSE.txt`](web/fonts/LICENSE.txt))
 - Icons: Font Awesome Free (loaded from jsDelivr)
 - UI design and code in `web/`: AL-Studios

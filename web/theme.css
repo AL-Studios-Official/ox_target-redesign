@@ -20,7 +20,7 @@
 
 /* Examples:
    Purple  -> --accent-rgb: 66 0 255;    --accent-soft-rgb: 160 135 255; --on-accent: #ffffff;
-   Blue    -> --accent-rgb: 125 170 255; --accent-soft-rgb: 125 170 255; --on-accent: #0b0c0e;
-   Green   -> --accent-rgb: 110 231 160; --accent-soft-rgb: 110 231 160; --on-accent: #0b0c0e;
-   Red     -> --accent-rgb: 255 120 120; --accent-soft-rgb: 255 120 120; --on-accent: #0b0c0e;
+   Blue    -> --accent-rgb: 59 130 246;  --accent-soft-rgb: 120 170 255; --on-accent: #ffffff;
+   Red     -> --accent-rgb: 239 68 68;   --accent-soft-rgb: 248 130 130; --on-accent: #ffffff;
+   Orange  -> --accent-rgb: 249 115 22;  --accent-soft-rgb: 249 115 22;  --on-accent: #1a0d02;
 */

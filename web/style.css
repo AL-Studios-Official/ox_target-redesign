@@ -174,14 +174,14 @@ body.is-on #eye { animation: eyeIn 320ms var(--spring) both; }
 }
 
 .option-container:hover .option-icon {
-  color: var(--paper);
+  color: var(--ic);
   background: var(--ink);
 }
 .option-container:hover .option-icon i { animation: iconWiggle 520ms var(--ease); }
 
 /* Custom iconColor: tint the chip with it */
-.option-container.has-color .option-icon { color: var(--ic); background: #1d1e22; }
-.option-container.has-color:hover .option-icon { color: var(--ic); background: var(--ink); }
+.option-container.has-color .option-icon { background: #1d1e22; }
+.option-container.has-color:hover .option-icon { background: var(--ink); }
 
 .option-label {
   position: relative;
